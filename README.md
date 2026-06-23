@@ -22,3 +22,7 @@ Gravity Simulation: A vertical falling animation applied to the apples to mimic 
 Keyboard Inputs:
 Pressing F triggers the apple's falling animation sequence.  
 Pressing Space clears the current runtime offsets and resets the scene to its default parameters.
+
+### Output
+<img width="365" height="287" alt="image" src="https://github.com/user-attachments/assets/fdbdbc72-208d-450a-ab5a-3d226fba0215" />
+
